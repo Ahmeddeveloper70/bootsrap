@@ -1,0 +1,43 @@
+
+
+:root {
+    --mainColor: #0B5ED7;
+    --secondColor: #F8F9FA;
+}
+
+
+*{
+    box-sizing: border-box;
+}
+ .welcome {
+    background-image: url("../imges/bg-masthead.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 600px;
+}
+
+.welcome::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.sign_up {
+    background-image: url("../imges/bg-masthead.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 400px;
+}
+
+.f{
+    font-size: 100px;
+}
+
